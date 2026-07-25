@@ -1,0 +1,26 @@
+PageTurn End User License
+
+Copyright (c) 2026 xCompassionate. All rights reserved.
+
+PageTurn is free software to download and use. It is not open source.
+
+You may:
+- Download, install and run PageTurn on as many machines as you like
+- Use it for personal work and for commercial work at no cost
+- Share the link to this repository so other people can download it themselves
+
+You may not:
+- Sell, rent, sublicense or otherwise charge anyone for PageTurn
+- Repackage or redistribute the program or any part of it under your own name
+- Decompile, disassemble or reverse engineer the program, except where local law
+  says you are allowed to regardless of this agreement
+- Remove or alter this notice
+
+The program is provided as is, without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose and noninfringement. In no event shall the copyright holder
+be liable for any claim, damages or other liability arising from the use of the
+program.
+
+PageTurn bundles third party components, including Electron, pdf.js and pdf-lib,
+which remain under their own licenses.
